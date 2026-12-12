@@ -174,7 +174,7 @@ LLM-backed Telegram bot for university course selection — retrieval over cours
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=3punch&theme=tokyonight&hide_border=true)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=3punch&theme=tokyo-night&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=3punch&theme=tokyo-night&hide_border=true)
 
 </div>
 
